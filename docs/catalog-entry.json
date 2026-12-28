@@ -8,10 +8,12 @@
     "github": "mattiri"
   },
   "tags": [
-    "utility"
+    "utility",
+    "news"
   ],
   "kind": "widget",
   "tesserae_compat": "1.x",
+  "official": false,
   "screenshot_sizes": [
     "lg",
     "md",
@@ -22,7 +24,7 @@
   "release": {
     "version": "0.8.2",
     "tarball_url": "https://github.com/mattiri/tesserae-fact-card/archive/refs/tags/v0.8.2.tar.gz",
-    "sha256": "<sha256 of the tarball of the tag v0.8.2>"
+    "sha256": "7913302a495014befb707657165509ae13079c5a6767b6f3ba651b9a304d2d23"
   },
   "source": "https://github.com/mattiri/tesserae-fact-card"
 }

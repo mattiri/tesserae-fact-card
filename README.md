@@ -121,4 +121,4 @@ python3 tools/build_zip.py              # build fact_card.zip for Widgets → Up
 
 `tools/preview.py` needs a running Tesserae for the styles and fonts, and Google Chrome. It renders cells the way Tesserae's composer does. With `--solo` it renders a single cell without a margin, as for the screenshots in `docs/screenshots/`.
 
-The widget has been proposed for the community catalog of Tesserae ([`dmellok/tesserae-widgets`](https://github.com/dmellok/tesserae-widgets)). Until the proposal is accepted, the widget is not in the catalog. The draft of its entry is in [docs/catalog-entry.json](docs/catalog-entry.json).
+The widget has been proposed for the community catalog of Tesserae ([`dmellok/tesserae-widgets`](https://github.com/dmellok/tesserae-widgets)): [pull request #267](https://github.com/dmellok/tesserae-widgets/pull/267), for version 0.8.2. Until the proposal is accepted, the widget is not in the catalog. The draft of its entry is in [docs/catalog-entry.json](docs/catalog-entry.json).

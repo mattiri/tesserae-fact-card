@@ -121,4 +121,4 @@ python3 tools/build_zip.py              # fact_card.zip für Widgets → Upload 
 
 `tools/preview.py` braucht ein laufendes Tesserae für Styles und Schriften sowie Google Chrome. Es stellt Zellen so dar wie der Tesserae-Komposer. Mit `--solo` wird eine einzelne Zelle ohne Rand dargestellt, so wie für die Screenshots in `docs/screenshots/`.
 
-Das Widget ist beim Community-Katalog von Tesserae ([`dmellok/tesserae-widgets`](https://github.com/dmellok/tesserae-widgets)) vorgeschlagen. Bis der Vorschlag angenommen ist, steht es nicht im Katalog. Der Entwurf des Eintrags liegt in [docs/catalog-entry.json](docs/catalog-entry.json).
+Das Widget ist beim Community-Katalog von Tesserae ([`dmellok/tesserae-widgets`](https://github.com/dmellok/tesserae-widgets)) vorgeschlagen: [Pull Request #267](https://github.com/dmellok/tesserae-widgets/pull/267), für Version 0.8.2. Bis der Vorschlag angenommen ist, steht es nicht im Katalog. Der Entwurf des Eintrags liegt in [docs/catalog-entry.json](docs/catalog-entry.json).
