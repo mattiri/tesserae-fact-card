@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <!-- An example picture for Fact Card: drawn for the widget, in the six inks of an e-ink panel.
+       What matters sits in the middle of the height: the card crops the picture to a flat band. -->
+  <rect width="1200" height="800" fill="#FBF8F1"/>
+  <rect y="560" width="1200" height="240" fill="#2C5BA8"/>
+  <circle cx="250" cy="330" r="95" fill="#E8B92E"/>
+  <g fill="#FBF8F1">
+    <rect x="0" y="600" width="230" height="24" rx="12"/><rect x="330" y="600" width="150" height="24" rx="12"/>
+    <rect x="1010" y="600" width="190" height="24" rx="12"/>
+    <rect x="90" y="680" width="320" height="24" rx="12"/><rect x="560" y="680" width="110" height="24" rx="12"/>
+    <rect x="940" y="680" width="260" height="24" rx="12"/>
+    <rect x="330" y="760" width="260" height="24" rx="12"/><rect x="820" y="760" width="130" height="24" rx="12"/>
+  </g>
+  <!-- the light -->
+  <path d="M780 330 L380 230 L380 410 Z" fill="#E8B92E"/>
+  <!-- the tower -->
+  <path d="M760 350 L850 350 L905 720 L705 720 Z" fill="#FBF8F1"/>
+  <path d="M745 452 L866 452 L878 542 L733 542 Z" fill="#E0523E"/>
+  <path d="M719 630 L893 630 L905 712 L708 712 Z" fill="#E0523E"/>
+  <!-- the lantern room -->
+  <rect x="738" y="262" width="134" height="88" fill="#101010"/>
+  <rect x="758" y="278" width="94" height="56" fill="#E8B92E"/>
+  <rect x="754" y="250" width="102" height="14" fill="#101010"/>
+  <path d="M722 262 L888 262 L805 200 Z" fill="#101010"/>
+</svg>

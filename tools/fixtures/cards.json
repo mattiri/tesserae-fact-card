@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "own",
+    "title": "Leuchttürme – Wegweiser in der Nacht",
+    "fact": "Ein Leuchtturm zeigt Schiffen mit seinem Licht den Weg und warnt vor Untiefen und Klippen.",
+    "passage": "Das Licht ist weit über das Meer zu sehen. Jeder Leuchtturm blinkt in einem eigenen Muster, an dem ihn die Seeleute erkennen. Früher wohnte ein Leuchtturmwärter im Turm und passte auf die Lampe auf.",
+    "detail": "Heute sind die meisten Leuchttürme automatisch und werden aus der Ferne überwacht.",
+    "question": "Wofür braucht ein Schiff Leuchttürme, wenn es GPS hat?",
+    "topic": "Wissenschaft und Technik",
+    "accent": 4,
+    "icon": "ph-lighthouse",
+    "article": "Leuchtturm",
+    "url": "https://example.org/wiki/Leuchtturm",
+    "image": {
+      "src": "tools/fixtures/lighthouse.svg",
+      "credit": "Fact Card",
+      "license": "Beispielbild"
+    },
+    "rotation": "random",
+    "lang": "de",
+    "date": "2026-04-18",
+    "ai": {
+      "used": true,
+      "reason": "api"
+    },
+    "source_name": "Beispiel-Wiki"
+  },
+  {
+    "kind": "own",
+    "title": "Wale – Riesen im Meer",
+    "fact": "Wale sind Säugetiere und müssen zum Atmen an die Wasseroberfläche kommen.",
+    "passage": "Der Blauwal ist das größte Tier, das je gelebt hat. Wale sprechen sich mit Gesängen zu, die weit durch das Meer zu hören sind. Kalber trinken bei ihrer Mutter Milch.",
+    "detail": "Ein Blauwal isst mit einem Schluck mehrere hundert Kilogramm Kleintiere.",
+    "question": "Wie hört ein Wal die Rufe eines anderen Wals über hunderte Kilometer?",
+    "topic": "Natur und Umwelt",
+    "accent": 2,
+    "icon": "ph-fish",
+    "article": "Wal",
+    "url": "https://example.org/wiki/Wal",
+    "image": {
+      "src": "tools/fixtures/whale.svg",
+      "credit": "Fact Card",
+      "license": "Beispielbild"
+    },
+    "rotation": "random",
+    "lang": "de",
+    "date": "2026-04-18",
+    "ai": {
+      "used": true,
+      "reason": "api"
+    },
+    "source_name": "Beispiel-Wiki"
+  },
+  {
+    "kind": "own",
+    "title": "Gewitter – Ladung in den Wolken",
+    "fact": "Bei einem Gewitter entlädt sich eine Wolke mit einem Blitz, und danach donnert es.",
+    "passage": "Ein Blitz ist wärmer als die Oberfläche der Sonne. Der Donner ist das Geräusch, den der Blitz in der Luft erzeugt. Weil Licht schneller ist als Schall, sieht man den Blitz zuerst.",
+    "detail": "Ein Gewitter zieht meistens in einer Stunde weiter.",
+    "question": "Warum sieht man den Blitz, bevor man den Donner hört?",
+    "topic": "Wissenschaft und Technik",
+    "accent": 5,
+    "icon": "ph-cloud-lightning",
+    "article": "Gewitter",
+    "url": "https://example.org/wiki/Gewitter",
+    "image": null,
+    "rotation": "random",
+    "lang": "de",
+    "date": "2026-04-18",
+    "ai": {
+      "used": true,
+      "reason": "api"
+    },
+    "source_name": "Beispiel-Wiki"
+  }
+]

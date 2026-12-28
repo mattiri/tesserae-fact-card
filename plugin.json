@@ -1,0 +1,185 @@
+{
+  "tesserae_compat": "1.x",
+  "name": "Fact Card",
+  "version": "0.8.2",
+  "kind": "widget",
+  "description": "An article on a card: the Wikipedia's article of the day or a random one it calls worth reading, or an article from wikis you enter once in the widget's settings, each with its lead picture and a topic. With an OpenAI-compatible API, the article is summarised.",
+  "icon": "ph-lightbulb",
+  "category": "reading",
+  "locales": [
+    "en",
+    "de"
+  ],
+  "supports": {
+    "sizes": [
+      "xs",
+      "sm",
+      "md",
+      "lg"
+    ]
+  },
+  "requires": [
+    "network:*",
+    "settings:plugin"
+  ],
+  "cell_options": [
+    {
+      "name": "source",
+      "type": "select",
+      "label": "Source",
+      "default": "mix",
+      "choices": [
+        {
+          "value": "wikipedia",
+          "label": "Wikipedia only"
+        },
+        {
+          "value": "own",
+          "label": "Own sources only (entered below)"
+        },
+        {
+          "value": "mix",
+          "label": "Wikipedia and own sources"
+        }
+      ],
+      "help": "Own sources are the wikis entered once under Settings → Widgets. When a source cannot be reached, the other steps in."
+    },
+    {
+      "name": "rotation",
+      "type": "select",
+      "label": "Choice of article",
+      "default": "random",
+      "choices": [
+        {
+          "value": "random",
+          "label": "A random article, new on every render"
+        },
+        {
+          "value": "daily",
+          "label": "The article of the day, the same all day"
+        }
+      ],
+      "help": "A random article is drawn anew on every render: from the Wikipedia, from the articles it calls excellent or worth reading, or from the own sources. The article of the day stays the same until midnight."
+    },
+    {
+      "name": "own_source",
+      "type": "select",
+      "label": "Which own sources",
+      "default": "",
+      "choices_from": "own_sources",
+      "help": "Every own source, or one of them. They are entered under Settings → Widgets.",
+      "show_if": {
+        "source": [
+          "own",
+          "mix"
+        ]
+      }
+    },
+    {
+      "name": "custom_topics",
+      "type": "textarea",
+      "label": "Categories of the own sources",
+      "default": "",
+      "help": "Optional. Categories the articles are drawn from, one per line, as the site names them. Empty: any article of the site. The categories apply to every own source of the cell.",
+      "show_if": {
+        "source": [
+          "own",
+          "mix"
+        ]
+      },
+      "advanced": true
+    },
+    {
+      "name": "show_picture",
+      "type": "boolean",
+      "label": "Show the article's picture",
+      "default": true
+    },
+    {
+      "name": "show_question",
+      "type": "boolean",
+      "label": "Show thinking prompt",
+      "default": true
+    },
+    {
+      "name": "ai_summary",
+      "type": "boolean",
+      "label": "Summarise with AI",
+      "default": true,
+      "help": "An OpenAI-compatible API, set up in the widget's settings, turns the article into the card's fields. Without an API key, the first sentences of the article are used."
+    },
+    {
+      "name": "language",
+      "type": "select",
+      "label": "Language",
+      "default": "de",
+      "choices": [
+        {
+          "value": "de",
+          "label": "Deutsch"
+        },
+        {
+          "value": "en",
+          "label": "English"
+        }
+      ],
+      "help": "The language of the summaries and of messages. The Wikipedia and the own sources are in their own language; without an API, the card shows the article's sentences.",
+      "advanced": true
+    },
+    {
+      "name": "seed",
+      "type": "string",
+      "label": "Rotation seed",
+      "default": "",
+      "help": "Optional text that gives this cell a rotation of its own.",
+      "advanced": true
+    }
+  ],
+  "settings": [
+    {
+      "name": "own_sources",
+      "type": "textarea",
+      "label": "Own sources",
+      "default": "",
+      "placeholder": "My wiki | https://wiki.example.org",
+      "help": "Wikis of your own choice, one per line, each with a name and the address of the site: Name | Address. The site has to run MediaWiki. Every cell can then draw cards from them."
+    },
+    {
+      "name": "ai_base_url",
+      "type": "string",
+      "label": "AI address",
+      "default": "https://api.mistral.ai/v1",
+      "help": "The base address of an OpenAI-compatible API. The widget calls its /chat/completions."
+    },
+    {
+      "name": "ai_api_key",
+      "type": "string",
+      "label": "AI API key",
+      "secret": true
+    },
+    {
+      "name": "ai_model",
+      "type": "string",
+      "label": "AI model",
+      "default": "mistral-small-latest"
+    },
+    {
+      "name": "contact",
+      "type": "string",
+      "label": "Contact for the Wikipedia",
+      "default": "",
+      "help": "An e-mail address or a website where you can be reached. The widget names it to the Wikipedia, which asks for it and allows far more requests when it is given.",
+      "advanced": true
+    }
+  ],
+  "render": {
+    "needs_network": true
+  },
+  "updates": {
+    "on_schedule": [
+      {
+        "kind": "daily"
+      }
+    ]
+  }
+}

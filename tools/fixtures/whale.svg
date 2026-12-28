@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <!-- An example picture for Fact Card: drawn for the widget, in the six inks of an e-ink panel -->
+  <rect width="1200" height="800" fill="#2C5BA8"/>
+  <g fill="#FBF8F1">
+    <circle cx="150" cy="120" r="16"/><circle cx="215" cy="60" r="9"/><circle cx="1090" cy="170" r="12"/>
+    <circle cx="1030" cy="690" r="18"/><circle cx="1120" cy="620" r="9"/><circle cx="90" cy="690" r="11"/>
+  </g>
+  <!-- the spout -->
+  <path d="M760 150 q-40 -90 -110 -110 M760 150 q0 -120 -30 -140 M760 150 q45 -90 110 -110" stroke="#FBF8F1" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <!-- the whale -->
+  <path d="M170 470 Q300 330 560 330 Q820 330 900 440 L1010 300 Q1060 420 1000 500 L1130 520 Q1050 600 930 570 Q830 620 560 620 Q300 620 170 470 Z" fill="#101010"/>
+  <path d="M250 520 Q450 610 780 560" stroke="#FBF8F1" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <circle cx="790" cy="410" r="13" fill="#FBF8F1"/>
+  <!-- a fish -->
+  <path d="M180 680 q40 -34 90 0 q-50 34 -90 0 Z M270 680 l40 -22 l0 44 Z" fill="#E8B92E"/>
+</svg>
